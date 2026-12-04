@@ -206,7 +206,7 @@ def main():
     print("=" * 45)
     print("    STUDENT INFORMATION FILE SYSTEM")
     print("=" * 45)
-    print("Name: [Your Full Name]")
+    print("Name: Daniel Eidderf P. Manaois")
     print("Section: IV-BSIT-A")
     print("Activity: P5 - File Input and Output")
     print("=" * 45)

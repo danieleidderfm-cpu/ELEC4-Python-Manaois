@@ -1,0 +1,6 @@
+1|Jay-R Cadorna|IV-BSIT-A|85.00
+2|Ace Pacopac|IV-BSIT-A|92.50
+3|Cyven Pastrana|IV-BSIT-A|89.00
+4|Matt Zacarias|IV-BSIT-A|94.00
+5|John Louie Caasi|IV-BSIT-A|91.00
+6|Daniel Eidderf P. Manaois|IV-BSIT-A|87.00
