@@ -35,14 +35,14 @@ recursion, and object-oriented programming.
 
 ## Set 2 - Advanced Python
 
-**Development Branch:** `set-2` (Planned)
+**Development Branch:** `set-2`
 
 | Activity | Description | Folder |
 |---|---|---|
-| P5 - Student Information File System | Store and manage student records using files. | Pending |
-| P6 - Recursion Toolkit | Solve problems using recursive functions. | Pending |
-| P7 - Student Management System with Classes | Apply classes, objects, and encapsulation. | Pending |
-| P8 - Inheritance and Polymorphism | Demonstrate inheritance and method overriding. | Pending |
+| P5 - Student Information File System | Store and manage student records using files. | [View Activity](https://github.com/danieleidderfm-cpu/ELEC4-Python-Manaois/tree/set-2/set2/p5/) |
+| P6 - Recursion Toolkit | Solve problems using recursive functions. | [View Activity](https://github.com/danieleidderfm-cpu/ELEC4-Python-Manaois/tree/set-2/set2/p6/) |
+| P7 - Student Management System with Classes | Apply classes, objects, and encapsulation. | [View Activity](https://github.com/danieleidderfm-cpu/ELEC4-Python-Manaois/tree/set-2/set2/p7/) |
+| P8 - Inheritance and Polymorphism | Demonstrate inheritance and method overriding. | [View Activity](https://github.com/danieleidderfm-cpu/ELEC4-Python-Manaois/tree/set-2/set2/p8/) |
 
 ## Prerequisites
 
@@ -61,6 +61,12 @@ To access and run the Set 1 activities, switch to the set-1 branch:
 
 ```bash
 git checkout set-1
+```
+
+To access and run the Set 2 activities, switch to the set-2 branch:
+
+```bash
+git checkout set-2
 ```
 
 ## How to Run the Activities
@@ -101,6 +107,50 @@ python set1/p4/p4_exceptions.py
 
 Use the menu to perform division and read files while
 demonstrating exception handling.
+
+### P5 - Student Information File System
+
+```bash
+python set2/p5/p5_file_system.py
+```
+
+Use the menu to add, display, search, and update student
+records. The records are saved in students.txt and loaded
+when the program is restarted.
+
+### P6 - Recursion Toolkit
+
+```bash
+python set2/p6/p6_recursion.py
+```
+
+Use the menu to calculate factorials, generate Fibonacci
+sequences, calculate the sum of numbers, and perform
+recursive searching.
+
+### P7 - Student Management System with Classes
+
+```bash
+python set2/p7/p7_classes.py
+```
+
+The program demonstrates three related classes, student
+objects, encapsulation, getters, setters, and grade validation.
+
+It displays the original student records, updates one student,
+and displays the updated records.
+
+### P8 - Inheritance and Polymorphism
+
+```bash
+python set2/p8/p8_inheritance.py
+```
+
+The program demonstrates inheritance through the Person,
+Student, and Teacher classes.
+
+It uses method overriding and polymorphism to display
+different introductions from the same method call.
 
 ## Program Screenshots
 
@@ -185,6 +235,84 @@ demonstrating exception handling.
 #### Successful File Reading
 
 ![Successful File](https://raw.githubusercontent.com/danieleidderfm-cpu/ELEC4-Python-Manaois/set-1/set1/p4/screenshots/06-successful-file.png)
+
+---
+
+### P5 - Student Information File System
+
+#### Add Student Records
+
+![Add Students](https://raw.githubusercontent.com/danieleidderfm-cpu/ELEC4-Python-Manaois/set-2/set2/p5/screenshots/01-add-students.png)
+
+#### Display Student Records
+
+![Display Students](https://raw.githubusercontent.com/danieleidderfm-cpu/ELEC4-Python-Manaois/set-2/set2/p5/screenshots/02-display-students.png)
+
+#### Search Student by ID
+
+![Search Student](https://raw.githubusercontent.com/danieleidderfm-cpu/ELEC4-Python-Manaois/set-2/set2/p5/screenshots/03-search-student.png)
+
+#### Update Student Information
+
+![Update Student](https://raw.githubusercontent.com/danieleidderfm-cpu/ELEC4-Python-Manaois/set-2/set2/p5/screenshots/04-update-student.png)
+
+#### Input Validation
+
+![Input Validation](https://raw.githubusercontent.com/danieleidderfm-cpu/ELEC4-Python-Manaois/set-2/set2/p5/screenshots/05-validation.png)
+
+#### Exit Program
+
+![Exit Program](https://raw.githubusercontent.com/danieleidderfm-cpu/ELEC4-Python-Manaois/set-2/set2/p5/screenshots/06-exit.png)
+
+---
+
+### P6 - Recursion Toolkit
+
+#### Factorial
+
+![Factorial](https://raw.githubusercontent.com/danieleidderfm-cpu/ELEC4-Python-Manaois/set-2/set2/p6/screenshots/01-factorial.png)
+
+#### Fibonacci Sequence
+
+![Fibonacci Sequence](https://raw.githubusercontent.com/danieleidderfm-cpu/ELEC4-Python-Manaois/set-2/set2/p6/screenshots/02-fibonacci.png)
+
+#### Sum of Numbers
+
+![Sum of Numbers](https://raw.githubusercontent.com/danieleidderfm-cpu/ELEC4-Python-Manaois/set-2/set2/p6/screenshots/03-sum-numbers.png)
+
+#### Recursive Search - Found
+
+![Search Found](https://raw.githubusercontent.com/danieleidderfm-cpu/ELEC4-Python-Manaois/set-2/set2/p6/screenshots/04-search-found.png)
+
+#### Recursive Search - Not Found
+
+![Search Not Found](https://raw.githubusercontent.com/danieleidderfm-cpu/ELEC4-Python-Manaois/set-2/set2/p6/screenshots/05-search-not-found.png)
+
+#### Input Validation
+
+![Input Validation](https://raw.githubusercontent.com/danieleidderfm-cpu/ELEC4-Python-Manaois/set-2/set2/p6/screenshots/06-validation.png)
+
+#### Exit Program
+
+![Exit Program](https://raw.githubusercontent.com/danieleidderfm-cpu/ELEC4-Python-Manaois/set-2/set2/p6/screenshots/07-exit.png)
+
+---
+
+### P7 - Student Management System with Classes
+
+#### Program Output
+
+![Program Output](https://raw.githubusercontent.com/danieleidderfm-cpu/ELEC4-Python-Manaois/set-2/set2/p7/screenshots/01-program-output.png)
+
+---
+
+### P8 - Inheritance and Polymorphism
+
+#### Program Output
+
+![Program Output](https://raw.githubusercontent.com/danieleidderfm-cpu/ELEC4-Python-Manaois/set-2/set2/p8/screenshots/01-program-output.png)
+
+---
 
 ## Technologies Used
 
